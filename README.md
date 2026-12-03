@@ -13,7 +13,7 @@ Works in a desktop browser with a keyboard or a gamepad, or on a phone or tablet
 | Keys | Action |
 |---|---|
 | `A` `D` or arrows | Run |
-| `Space` / `W` / `J` | Jump — let go early for a short hop; by a reaper's hook, Jump again to swing off |
+| `Space` / `W` / `J` | Jump — let go early for a short hop; by a reaper's hook, Jump again to swing off (`↓` lets go) |
 | `Shift` / `F` / `I` | Flicker — swap the world, Quick ⇄ Still |
 | `S` / `↓` / `K` on the ground | Slash |
 | `S` / `↓` / `K` in the air | Drop Reap |
@@ -28,6 +28,8 @@ Works in a desktop browser with a keyboard or a gamepad, or on a phone or tablet
 End a night with 100 chips and the house opens: Grimm's Gamble, a slot machine that pays out powers for the next night. Bet 10 to 100 chips a pull — the bigger the bet, the better the odds (↑ ↓ or − + sets the bet, Space pulls, Esc walks away; on a pad, the d-pad, A and B).
 
 Land on a jack-o'-lantern and it bounces you, again and again; no button needed.
+
+The night shows what each thing wants: brass chevrons over where a Drop Reap would land, a bone arc over what a Slash would hit, and the right mark flashes when you try the wrong move. Sealed walls wear the mark of the rune or plate that opens them, bone gates tether the souls that open them, and if you're stuck in a room for a while, its unsolved pieces glow.
 
 The Sexton's Stair: hauling a winch in one room changes a room later in the night, and some changes carry into the next night (the Sexton's Book). Each night's rooms are new to the last.
 
