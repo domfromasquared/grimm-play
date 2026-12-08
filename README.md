@@ -1,38 +1,38 @@
 # Grimm
 
-A reaper's night in the Quick and the Still — a 2.5D graveyard puzzle-platformer.
+One reaper. Two worlds. No overtime pay. A 2.5D graveyard puzzle-platformer in which you'll get used to dying.
 
 **Play it in your browser: https://domfromasquared.github.io/grimm-play/**
 
-Works in a desktop browser with a keyboard or a gamepad, or on a phone or tablet held sideways (Chrome, Edge, Firefox or Safari with WebGL 2). The first load is about 30 MB.
+Works in a desktop browser with a keyboard or a gamepad, or on a phone or tablet held sideways (Chrome, Edge, Firefox or Safari with WebGL 2). The first load is about 30 MB. The graveyard is worth the wait. Probably.
 
-**On a phone:** ◀ ▶ under your left thumb (slide between them without lifting), JUMP, REAP and FLICK under your right (and ITEM while you hold a power), the manifest and pause at the top. Tap anywhere to resume from pause. On Android, tapping *Begin the night* goes fullscreen; on iPhone, use Share → Add to Home Screen for a fullscreen game.
+**On a phone:** ◀ ▶ under your left thumb (slide between them without lifting), JUMP, REAP and FLICK under your right (and ITEM while you hold a power), the manifest and pause at the top. Tap anywhere to resume from pause; they'll still be there. On Android, tapping *Clock in* goes fullscreen; on iPhone, use Share → Add to Home Screen for a fullscreen game.
 
 **With a keyboard:**
 
 | Keys | Action |
 |---|---|
-| `A` `D` or arrows | Run |
-| `Space` / `W` / `J` | Jump — let go early for a short hop; by a reaper's hook, Jump again to swing off (`↓` lets go) |
-| `Shift` / `F` / `I` | Flicker — swap the world, Quick ⇄ Still |
+| `A` `D` or arrows | Run. Away counts as a direction |
+| `Space` / `W` / `J` | Jump — let go early for a short hop; the rest is gravity. By a reaper's hook, Jump again to swing off (`↓` lets go) |
+| `Shift` / `F` / `I` | Flicker — swap the world, Quick ⇄ Still. Mind your feet |
 | `S` / `↓` / `K` on the ground | Slash |
 | `S` / `↓` / `K` in the air | Drop Reap |
-| `E` | Use the power you won at the slot machine |
-| `L` | The night's manifest |
-| `Esc` / `P` | Pause (its tick boxes mute the music or the sound effects) |
+| `E` | Use the power you won at the slot machine, if you won one |
+| `L` | The night's manifest: who fell, how, and who got away |
+| `Esc` / `P` | Pause. The night won't, but you may (its tick boxes hush the music or the sound effects) |
 
 `J` `K` `I` are a one-handed cluster: run with the other hand on `A` `D` or the arrows.
 
-**With a gamepad:** d-pad or left stick to run, A to jump, X or B (or down) to slash and Drop Reap, either shoulder to Flicker, Y for the power, Start to pause, Back for the manifest. Every screen takes the pad, and the controls shown follow whichever you used last.
+**With a gamepad:** d-pad or left stick to run, A to jump, X or B (or down) to slash and Drop Reap, either shoulder to Flicker, Y for the power, Start to pause, Back for the manifest. Every screen takes the pad, and the controls shown follow whichever you used last. We're attentive like that.
 
-End a night with 100 chips and the house opens: Grimm's Gamble, a slot machine that pays out powers for the next night. Bet 10 to 100 chips a pull — the bigger the bet, the better the odds (↑ ↓ or − + sets the bet, Space pulls, Esc walks away; on a pad, the d-pad, A and B).
+End a night with 100 chips and the house opens: Grimm's Gamble, a slot machine that pays out powers for the next night. Bet 10 to 100 chips a pull — the bigger the bet, the better the odds. The house would like to say sorry about the rest. It won't. (↑ ↓ or − + sets the bet, Space pulls, Esc walks away while you still can; on a pad, the d-pad, A and B.)
 
-Land on a jack-o'-lantern and it bounces you, again and again; no button needed.
+Land on a jack-o'-lantern and it bounces you, again and again; no button needed. It isn't helping. It just does that.
 
-The night shows what each thing wants: brass chevrons over where a Drop Reap would land, a bone arc over what a Slash would hit, and the right mark flashes when you try the wrong move. Sealed walls wear the mark of the rune or plate that opens them, bone gates tether the souls that open them, and if you're stuck in a room for a while, its unsolved pieces glow.
+The night shows what each thing wants: brass chevrons over where a Drop Reap would land, a bone arc over what a Slash would hit, and the right mark flashes when you try the wrong move. Sealed walls wear the mark of the rune or plate that opens them, bone gates tether the souls that open them, and if you're stuck in a room for a while, its unsolved pieces glow. No pressure.
 
-The Sexton's Stair: hauling a winch in one room changes a room later in the night, and some changes carry into the next night (the Sexton's Book). Each night's rooms are new to the last.
+The Sexton's Stair: hauling a winch in one room changes a room later in the night, and some changes carry into the next night (the Sexton's Book). Each night's rooms are new to the last. Your deaths are not.
 
-Your nights are remembered in this browser's storage.
+Your nights are remembered in this browser's storage. Fondly. Too fondly.
 
 This repository holds only the built game (Godot 4.7.2 web export). The fonts it bundles are free fonts; their licences are in `licenses/`.
