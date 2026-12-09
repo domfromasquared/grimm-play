@@ -29,6 +29,8 @@ Sound on, please. Every thud, chime and footstep was made for this graveyard, an
 
 End a night with 100 chips and the house opens: Grimm's Gamble, a slot machine that pays out powers for the next night. Bet 10 to 100 chips a pull — the bigger the bet, the better the odds. The house would like to say sorry about the rest. It won't. (↑ ↓ or − + sets the bet, Space pulls, Esc walks away while you still can; on a pad, the d-pad, A and B.)
 
+The souls you're sent for are poltergeists now, ten of them, each dressed for how it died: the twig, the bandage, the bowler and monocle, the shackle and nightcap. They wave. It isn't a greeting.
+
 Land on a jack-o'-lantern and it bounces you, again and again; no button needed. It isn't helping. It just does that.
 
 The night shows what each thing wants: brass chevrons over where a Drop Reap would land, a bone arc over what a Slash would hit, and the right mark flashes when you try the wrong move. Sealed walls wear the mark of the rune or plate that opens them, bone gates tether the souls that open them, and if you're stuck in a room for a while, its unsolved pieces glow. No pressure.
