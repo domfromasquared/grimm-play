@@ -6,6 +6,8 @@ One reaper. Two worlds. No overtime pay. A 2.5D graveyard puzzle-platformer in w
 
 Works in a desktop browser with a keyboard or a gamepad, or on a phone or tablet held sideways (Chrome, Edge, Firefox or Safari with WebGL 2). The first load is about 30 MB. The graveyard is worth the wait. Probably.
 
+Sound on, please. Every thud, chime and footstep was made for this graveyard, and the music turns cold when the world does. The pause screen can hush it. Rude, but allowed.
+
 **On a phone:** ◀ ▶ under your left thumb (slide between them without lifting), JUMP, REAP and FLICK under your right (and ITEM while you hold a power), the manifest and pause at the top. Tap anywhere to resume from pause; they'll still be there. On Android, tapping *Clock in* goes fullscreen; on iPhone, use Share → Add to Home Screen for a fullscreen game.
 
 **With a keyboard:**
