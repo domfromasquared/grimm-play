@@ -37,6 +37,8 @@ The night shows what each thing wants: brass chevrons over where a Drop Reap wou
 
 The Sexton's Stair: hauling a winch in one room changes a room later in the night, and some changes carry into the next night (the Sexton's Book). Each night's rooms are new to the last. Your deaths are not.
 
+Every fifth night is a performance review. Your Supervisor would like a word, and he's wrapped in it: send his paperwork back where it came from, cut the red tape, and take his chips off him two at a time. The arch stays sealed until he's filed. Management has more where he came from. They're on their way.
+
 Your nights are remembered in this browser's storage. Fondly. Too fondly.
 
 This repository holds only the built game (Godot 4.7.2 web export). The fonts it bundles are free fonts; their licences are in `licenses/`.
