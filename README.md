@@ -39,6 +39,8 @@ The Sexton's Stair: hauling a winch in one room changes a room later in the nigh
 
 Every fifth night is a performance review. Your Supervisor would like a word, and he's wrapped in it: send his paperwork back where it came from, cut the red tape, and take his chips off him two at a time. The arch stays sealed until he's filed. Management has more where he came from. They're on their way.
 
+Every twelfth night, the Ferryman. His token hangs in the night's last room, off the path and up where the room's trick and a Flicker in the air put you. Bring it through the arch and he's there after the card: two chips for the crossing, no refunds, and an island of chips over black water on his meter. Forty-five seconds. Fall in and you're back on the dock, dripping, the meter still running. Ten chips on the dock buy fifteen more seconds, once. At nought he poles off without you. As agreed.
+
 Your nights are remembered in this browser's storage. Fondly. Too fondly.
 
 This repository holds only the built game (Godot 4.7.2 web export). The fonts it bundles are free fonts; their licences are in `licenses/`.
