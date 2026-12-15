@@ -47,6 +47,8 @@ The Night Watchman is a ghoul while the moon's behind cloud and a dog the size o
 
 The Temp does everything you just did, a second after you did it. He has never had an original thought and he isn't starting tonight. Walk him onto the ice, then change your mind about the ice. Land a hit and he clocks in for overtime: temps from the agency run your last few steps, so don't be where you were.
 
+Can't wait for your review? Performance reviews, on the title, sits you down with any of the six whenever you like, as practice. None of it goes in your file: chips won or lost go back in the drawer, the deaths never happened, and tonight is exactly where you left it. Leave through the arch, or from the pause sheet when the meeting is going badly.
+
 Every twelfth night, the Ferryman. His token hangs in the night's last room, off the path and up where the room's trick and a Flicker in the air put you. Bring it through the arch and he's there after the card: two chips for the crossing, no refunds, and a tower of tomb slabs over black water on his meter. Every slab gives a moment after you land on it, and the chips get thicker the higher it goes. Forty-five seconds. Fall in and you're back on the dock, dripping, the meter still running, and the chips you already took stay taken. Nobody restocks the penthouse. Ten chips on the dock buy fifteen more seconds, once. At nought he poles off without you. As agreed.
 
 Your nights are remembered in this browser's storage. Fondly. Too fondly.
