@@ -41,7 +41,7 @@ Some walls are only there for the paperwork. Walk into the suspicious ones.
 
 The Sexton's Stair: hauling a winch in one room changes a room later in the night, and some changes carry into the next night (the Sexton's Book). Each night's rooms are new to the last. Your deaths are not.
 
-Every fifth night is a performance review. Your Supervisor would like a word, and he's wrapped in it: send his paperwork back where it came from, cut the red tape, and take his chips off him two at a time. The arch stays sealed until he's filed. Management has more where he came from: the Night Watchman, the Collector, the Temp, the Backlog and the Pit Boss each get a review night of their own.
+Every fifth night is a performance review. Your Supervisor would like a word, and he's wrapped in it: send his paperwork back where it came from, cut the red tape, and take his chips off him two at a time. The arch stays sealed until he's filed. Management has more where he came from: the Night Watchman, the Collector, the Temp, the Backlog and the Pit Boss each get a review night of their own. Then there's the Board.
 
 The Night Watchman is a ghoul while the moon's behind cloud and a dog the size of a tomb when it isn't. The ghoul brings fire and keeps his distance. The dog doesn't care about fire. Neither of them has any cardio.
 
@@ -49,7 +49,9 @@ The Temp does everything you just did, a second after you did it. He has never h
 
 The Pit Boss runs the floor from a hole beside his own slot machine, which tells you most of what you need to know about him. He pulls the lever, the reels shed whatever they like on you, and the STOP that's lit is always the one at the far end. Drop Reap it on a line of bombs and he leans in to admire his winnings. Let him. The house does cheat, just not every spin.
 
-Can't wait for your review? Performance reviews, on the title, sits you down with any of the six whenever you like, as practice. None of it goes in your file: chips won or lost go back in the drawer, the deaths never happened, and tonight is exactly where you left it. Leave through the arch, or from the pause sheet when the meeting is going badly.
+The Board is the top of the chain, and it doesn't come to you: the whole night tips onto its table, seen from above, and its planchette slides at you like it's late for something. Hop, and Drop Reap the glass. Break it and the thing goes limp for a few seconds, just long enough to walk it over the letter that's lit and put some words in its mouth for a change. Then it mends, and takes notes. Some of the notes are on fire. Finish its sentence for it and the meeting is over. After that there's a long road, a casino a long way off, and a decision you made some time ago.
+
+Can't wait for your review? Performance reviews, on the title, sits you down with any of the seven whenever you like, as practice. None of it goes in your file: chips won or lost go back in the drawer, the deaths never happened, and tonight is exactly where you left it. Leave through the arch, or from the pause sheet when the meeting is going badly.
 
 Every twelfth night, the Ferryman. His token hangs in the night's last room, off the path and up where the room's trick and a Flicker in the air put you. Bring it through the arch and he's there after the card: two chips for the crossing, no refunds, and a tower of tomb slabs over black water on his meter. Every slab gives a moment after you land on it, and the chips get thicker the higher it goes. Forty-five seconds. Fall in and you're back on the dock, dripping, the meter still running, and the chips you already took stay taken. Nobody restocks the penthouse. Ten chips on the dock buy fifteen more seconds, once. At nought he poles off without you. As agreed.
 
