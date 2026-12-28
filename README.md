@@ -29,7 +29,7 @@ Sound on, please. Every thud, chime and footstep was made for this graveyard, an
 
 Grimm gets three hits a life, counted in the soul flames under the night's name. The first two knock him flat and he gets back up: where he stood, or on the last solid ground if spikes or thin air were involved. The third is a proper death, and it's back to the last lamp you lit. Every room lights one at its door. The paperwork restarts there.
 
-End a night with 100 chips and the house opens: Grimm's Gamble, a slot machine that pays out powers for the next night. Bet 10 to 100 chips a pull — the bigger the bet, the better the odds. The house would like to say sorry about the rest. It won't. (↑ ↓ or − + sets the bet, Space pulls, Esc walks away while you still can; on a pad, the d-pad, A and B.)
+End a night with 100 chips and the night's card holds the door for the house: `E` goes in (Y on a pad, or tap its line), `Space` deals the next night instead. Inside is Grimm's Gamble, a slot machine that pays out powers for the next night. Bet 10 to 100 chips a pull — the bigger the bet, the better the odds. The house would like to say sorry about the rest. It won't. (↑ ↓ or − + sets the bet, Space pulls, Esc walks away while you still can; on a pad, the d-pad, A and B.)
 
 The souls you're sent for are poltergeists now, ten of them, each dressed for how it died: the twig, the bandage, the bowler and monocle, the shackle and nightcap. They wave. It isn't a greeting.
 
@@ -41,7 +41,7 @@ Some walls are only there for the paperwork. Walk into the suspicious ones.
 
 The Sexton's Stair: hauling a winch in one room changes a room later in the night, and some changes carry into the next night (the Sexton's Book). Each night's rooms are new to the last. Your deaths are not.
 
-Every fifth night is a performance review. Your Supervisor would like a word, and he's wrapped in it: send his paperwork back where it came from, cut the red tape, and take his chips off him two at a time. The arch stays sealed until he's filed. Management has more where he came from: the Night Watchman, the Collector, the Temp, the Backlog and the Pit Boss each get a review night of their own. Then there's the Board.
+Every fifth night is a performance review, and the night's name counts down to it. Your Supervisor would like a word, and he's wrapped in it: send his paperwork back where it came from, cut the red tape, and take his chips off him two at a time. The arch stays sealed until he's filed. Management has more where he came from: the Night Watchman, the Collector, the Temp, the Backlog and the Pit Boss each get a review night of their own. Then there's the Board.
 
 The Night Watchman is a ghoul while the moon's behind cloud and a dog the size of a tomb when it isn't. The ghoul brings fire and keeps his distance. The dog doesn't care about fire. Neither of them has any cardio.
 
@@ -54,6 +54,8 @@ The Board is the top of the chain, and it doesn't come to you: the whole night t
 Can't wait for your review? Performance reviews, on the title, sits you down with any of the seven whenever you like, as practice. None of it goes in your file: chips won or lost go back in the drawer, the deaths never happened, and tonight is exactly where you left it. Leave through the arch, or from the pause sheet when the meeting is going badly.
 
 Every twelfth night, the Ferryman. His token hangs in the night's last room, off the path and up where the room's trick and a Flicker in the air put you. Bring it through the arch and he's there after the card: two chips for the crossing, no refunds, and a tower of tomb slabs over black water on his meter. Every slab gives a moment after you land on it, and the chips get thicker the higher it goes. Forty-five seconds. Fall in and you're back on the dock, dripping, the meter still running, and the chips you already took stay taken. Nobody restocks the penthouse. Ten chips on the dock buy fifteen more seconds, once. At nought he poles off without you. As agreed.
+
+A night going badly can be unfiled: *clock out* on the pause card (press it twice; it checks) and it's back to the title, with tonight dealt again from its first door and the chips you walked in with. Once the arch has filed the night, it's filed.
 
 Your nights are remembered in this browser's storage. Fondly. Too fondly.
 
