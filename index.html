@@ -2,217 +2,244 @@
 <html lang="en">
 	<head>
 		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
+		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, viewport-fit=cover">
+		<meta name="theme-color" content="#0f0d1c">
 		<title>Grimm</title>
+		<!-- Grimm's loading page (docs/AAA_PLAN.md, phase 6). The export fills the
+		     $GODOT_ names in. The page is whole on its own: no font, picture or
+		     script from anywhere else. He walks from the graveyard toward the
+		     casino as the night downloads; at the end of it he is on shift. -->
 		<style>
-html, body, #canvas {
-	margin: 0;
-	padding: 0;
-	border: 0;
-}
-
-body {
-	color: white;
-	background-color: black;
-	overflow: hidden;
-	touch-action: none;
-}
-
-#canvas {
-	display: block;
-}
-
-#canvas:focus {
-	outline: none;
-}
-
-#status, #status-splash, #status-progress {
-	position: absolute;
-	left: 0;
-	right: 0;
-}
-
-#status, #status-splash {
-	top: 0;
-	bottom: 0;
-}
-
+html, body, #canvas { margin: 0; padding: 0; border: 0; }
+body { color: #e8e0cf; background: #0f0d1c; overflow: hidden; touch-action: none; }
+#canvas { display: block; }
+#canvas:focus { outline: none; }
 #status {
-	background-color: #242424;
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: center;
-	visibility: hidden;
+	position: fixed; inset: 0; overflow: hidden; z-index: 1;
+	background: linear-gradient(#0f0d1c 0%, #15122a 38%, #221d38 66%, #382f50 100%);
+	font-family: "Libre Baskerville", Baskerville, "Hoefler Text", Georgia, serif;
+	transition: opacity .7s ease;
 }
-
-#status-splash {
-	max-height: 100%;
-	max-width: 100%;
-	margin: auto;
+#status.gone { opacity: 0; pointer-events: none; }
+#scene { position: absolute; inset: 0; width: 100%; height: 100%; }
+#title {
+	position: absolute; left: 0; right: 0; top: 15%; text-align: center;
+	font-size: clamp(44px, 11vmin, 104px); letter-spacing: .20em; text-indent: .20em;
+	color: #f2ead8; text-shadow: 0 0 34px rgba(190, 200, 255, .28);
 }
-
-#status-splash.show-image--false {
-	display: none;
+#memo {
+	position: absolute; left: 6%; right: 6%; top: calc(15% + clamp(66px, 16vmin, 150px));
+	text-align: center; font-size: clamp(14px, 2.5vmin, 21px); font-style: italic;
+	color: #b9b1c6; line-height: 1.45; min-height: 3em; transition: opacity .35s ease;
 }
-
-#status-splash.fullsize--true {
-	height: 100%;
-	width: 100%;
-	object-fit: contain;
+#road { position: absolute; left: 7%; right: 7%; bottom: 21%; height: 0; }
+#walker { position: absolute; bottom: 0; left: 0; width: clamp(38px, 8vmin, 66px); transform: translateX(-50%); transition: left .5s ease-out; }
+#walker svg { display: block; width: 100%; overflow: visible; }
+#walker.on svg { animation: trudge .62s ease-in-out infinite; transform-origin: 50% 100%; }
+@keyframes trudge { 0%, 100% { transform: rotate(-2.2deg) translateY(0); } 50% { transform: rotate(2.2deg) translateY(-3px); } }
+#casino { position: absolute; right: -2%; bottom: 0; width: clamp(64px, 15vmin, 130px); }
+#casino svg { display: block; width: 100%; overflow: visible; }
+.bulb { animation: chase 1.2s steps(1) infinite; }
+.bulb.b { animation-delay: -.6s; }
+@keyframes chase { 0% { opacity: 1; } 50% { opacity: .35; } }
+#bar {
+	position: absolute; left: 50%; bottom: 10.5%; transform: translateX(-50%);
+	width: min(420px, 62%); height: 5px; border-radius: 3px; background: rgba(232, 224, 207, .14); overflow: hidden;
 }
-
-#status-splash.use-filter--false {
-	image-rendering: pixelated;
+#bar i { display: block; height: 100%; width: 0; background: #d5a94e; border-radius: 3px; transition: width .5s ease-out; }
+#bar.busy i { width: 34% !important; transition: none; animation: slide 1.5s ease-in-out infinite alternate; }
+@keyframes slide { from { margin-left: 0; } to { margin-left: 66%; } }
+#count { position: absolute; left: 0; right: 0; bottom: 5.6%; text-align: center; font-size: clamp(11px, 1.9vmin, 15px); letter-spacing: .10em; color: #948ca6; }
+#notice {
+	display: none; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+	width: min(520px, 82%); box-sizing: border-box; padding: 22px 26px; text-align: center; line-height: 1.5;
+	background: #17131f; border: 2px solid #b08a3e; border-radius: 10px; color: #e8e0cf; font-size: 16px;
 }
-
-#status-progress, #status-notice {
-	display: none;
-}
-
-#status-progress {
-	bottom: 10%;
-	width: 50%;
-	margin: 0 auto;
-}
-
-#status-notice {
-	background-color: #5b3943;
-	border-radius: 0.5rem;
-	border: 1px solid #9b3943;
-	color: #e0e0e0;
-	font-family: 'Noto Sans', 'Droid Sans', Arial, sans-serif;
-	line-height: 1.3;
-	margin: 0 2rem;
-	overflow: hidden;
-	padding: 1rem;
-	text-align: center;
-	z-index: 1;
+#notice b { display: block; letter-spacing: .12em; margin-bottom: 8px; color: #d5a94e; }
+#notice small { display: block; margin-top: 12px; color: #948ca6; font-size: 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (max-height: 420px) { #title { top: 7%; } #memo { top: calc(7% + 54px); } #road { bottom: 25%; } }
+@media (prefers-reduced-motion: reduce) {
+	#walker.on svg, .bulb, #bar.busy i { animation: none; }
+	#bar.busy i { width: 100% !important; opacity: .5; }
 }
 		</style>
-		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 <style>html, body, canvas { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; overscroll-behavior: none; }</style>
 	</head>
 	<body>
-		<canvas id="canvas">
-			Your browser does not support the canvas tag.
-		</canvas>
-
-		<noscript>
-			Your browser does not support JavaScript.
-		</noscript>
+		<canvas id="canvas">Your browser does not support the canvas tag.</canvas>
+		<noscript>This one needs JavaScript. Management insists.</noscript>
 
 		<div id="status">
-			<img id="status-splash" class="show-image--true fullsize--true use-filter--true" src="index.png" alt="">
-			<progress id="status-progress"></progress>
-			<div id="status-notice"></div>
+			<svg id="scene" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+				<defs>
+					<radialGradient id="halo"><stop offset="0" stop-color="#cfd3f2" stop-opacity=".34"/><stop offset=".45" stop-color="#b9bfe6" stop-opacity=".10"/><stop offset="1" stop-color="#b9bfe6" stop-opacity="0"/></radialGradient>
+					<linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a6288" stop-opacity="0"/><stop offset="1" stop-color="#6a6288" stop-opacity=".34"/></linearGradient>
+				</defs>
+				<circle cx="640" cy="196" r="300" fill="url(#halo)"/>
+				<circle cx="640" cy="196" r="92" fill="#d9d5c8" opacity=".17"/>
+				<path fill="#282241" d="M0 520 L60 505 120 512 190 486 260 500 300 470 306 430 312 400 318 430 324 470 360 492 440 478 520 496 610 474 700 494 800 470 880 490 960 466 1050 488 1140 470 1210 492 1280 480 V720 H0Z"/>
+				<rect x="0" y="420" width="1280" height="170" fill="url(#mist)"/>
+				<g fill="#15111f">
+					<path d="M0 569 H1280 V720 H0Z"/>
+					<path d="M70 570 V528 q0 -20 20 -20 t20 20 V570Z M156 570 V538 h28 V570Z M232 570 v-40 h-13 v-9 h13 v-15 h9 v15 h13 v9 h-13 v40Z M338 570 V534 q0 -17 17 -17 t17 17 V570Z M470 570 V542 h34 l0 28Z M560 570 v-34 h-11 v-8 h11 v-13 h8 v13 h11 v8 h-11 v34Z"/>
+					<path d="M402 572 L408 524 L404 492 L411 492 L415 520 L419 572Z"/>
+					<path fill="none" stroke="#15111f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M408 498 L398 468 L380 450 L366 448 M398 468 L396 440 L384 420 M410 506 L424 474 L446 458 L464 460 M424 474 L426 444 L440 424 M396 452 L408 430 L406 410"/>
+					<path fill="none" stroke="#15111f" stroke-width="2.4" stroke-linecap="round" d="M380 450 L368 434 M384 420 L372 410 M446 458 L456 442 M440 424 L452 414 M426 446 L416 428 M406 410 L414 396 M464 460 L476 452"/>
+					<path d="M640 572 v-44 l4 -8 4 8 v14 h22 v-14 l4 -8 4 8 v14 h22 v-14 l4 -8 4 8 v14 h22 v-14 l4 -8 4 8 v14 h22 v-14 l4 -8 4 8 v44 h-8 v-20 h-22 v20 h-8 v-20 h-22 v20 h-8 v-20 h-22 v20 h-8 v-20 h-22 v20Z" opacity=".85"/>
+				</g>
+				<path fill="none" stroke="#37304c" stroke-width="2" d="M0 570 H1280"/>
+			</svg>
+			<div id="title">GRIMM</div>
+			<div id="memo" aria-live="polite"></div>
+			<div id="road">
+				<div id="casino"><svg viewBox="0 0 130 96" aria-hidden="true">
+					<path fill="#1d1729" d="M6 96 V44 H24 V26 H106 V44 H124 V96Z"/>
+					<path fill="#2a2038" d="M30 26 V8 H100 V26Z"/>
+					<text x="65" y="22" text-anchor="middle" font-size="14" font-family="Georgia, serif" letter-spacing="1.5" fill="#f0c45c">CASINO</text>
+					<path fill="#f0c45c" opacity=".85" d="M54 96 V66 q11 -14 22 0 V96Z"/>
+					<path fill="#f0c45c" opacity=".40" d="M14 58 h12 v16 h-12Z M34 50 h12 v14 h-12Z M84 50 h12 v14 h-12Z M104 58 h12 v16 h-12Z"/>
+					<g fill="#ffe3a0"><circle class="bulb" cx="32" cy="10" r="2"/><circle class="bulb b" cx="45" cy="6" r="2"/><circle class="bulb" cx="58" cy="5" r="2"/><circle class="bulb b" cx="72" cy="5" r="2"/><circle class="bulb" cx="85" cy="6" r="2"/><circle class="bulb b" cx="98" cy="10" r="2"/></g>
+				</svg></div>
+				<div id="walker" class="on"><svg viewBox="0 0 60 84" aria-hidden="true">
+					<path fill="none" stroke="#3b3228" stroke-width="3" stroke-linecap="round" d="M50 82 L44 10"/>
+					<path fill="#8d93a6" d="M44 10 Q24 -4 4 14 Q24 6 45 17Z"/>
+					<path fill="#0a0810" d="M28 16 C12 17 9 34 12 44 C8 58 5 72 4 83 H50 C50 70 47 56 43 45 C47 32 44 16 28 16Z"/>
+					<path fill="#e6dfcc" d="M21 33 q11 -9 21 1 q2 11 -5 16 q-6 4 -12 0 q-6 -6 -4 -17Z"/>
+					<circle cx="28" cy="38" r="3.4" fill="#0a0810"/><circle cx="38" cy="38" r="3.2" fill="#0a0810"/>
+				</svg></div>
+			</div>
+			<div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+			<div id="count"></div>
+			<div id="notice" role="alert"></div>
 		</div>
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":25366400,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":26798344,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
 (function () {
-	const statusOverlay = document.getElementById('status');
-	const statusProgress = document.getElementById('status-progress');
-	const statusNotice = document.getElementById('status-notice');
+	const $ = (id) => document.getElementById(id);
+	const overlay = $('status');
+	const walker = $('walker');
+	const bar = $('bar');
+	const touch = window.matchMedia('(pointer: coarse)').matches;
+	const MEMOS = [
+		'Please hold. Your shift is important to us.',
+		'Raising the moon. Union rules: one at a time.',
+		'Sharpening one (1) scythe. Budget pending.',
+		'Checking your references. They are all deceased.',
+		'Counting the dead. Lost count. Starting over.',
+		'Removing the chairs. Nobody sits on this job.',
+		'Dimming the lights, to save on lights.',
+		'Grave 14 is wet. Mind grave 14.',
+		'The establishment across the way is closed to staff.',
+		touch ? 'FLICK swaps worlds. The other one has different stone.'
+			: 'SHIFT swaps worlds. The other one has different stone.',
+		'Your robe has been laundered. It shrank. It is fine.',
+	];
+	let live = true;
+	let shown = -1;
+	let timer = 0;
 
-	let initializing = true;
-	let statusMode = '';
-
-	function setStatusMode(mode) {
-		if (statusMode === mode || !initializing) {
-			return;
-		}
-		if (mode === 'hidden') {
-			statusOverlay.remove();
-			initializing = false;
-			return;
-		}
-		statusOverlay.style.visibility = 'visible';
-		statusProgress.style.display = mode === 'progress' ? 'block' : 'none';
-		statusNotice.style.display = mode === 'notice' ? 'block' : 'none';
-		statusMode = mode;
+	function memo(text) {
+		$('memo').style.opacity = 0;
+		setTimeout(() => { $('memo').textContent = text; $('memo').style.opacity = 1; }, shown < 0 ? 0 : 340);
 	}
-
-	function setStatusNotice(text) {
-		while (statusNotice.lastChild) {
-			statusNotice.removeChild(statusNotice.lastChild);
+	function turn() {
+		// The first is always the first; after it, any but the last one said.
+		let i = 0;
+		if (shown >= 0) {
+			do { i = Math.floor(Math.random() * MEMOS.length); } while (i === shown);
 		}
-		const lines = text.split('\n');
-		lines.forEach((line) => {
-			statusNotice.appendChild(document.createTextNode(line));
-			statusNotice.appendChild(document.createElement('br'));
-		});
+		memo(MEMOS[i]);
+		shown = i;
 	}
-
-	function displayFailureNotice(err) {
+	function at(k) {
+		// He never quite gets there while it loads.
+		walker.style.left = (2 + 80 * k) + '%';
+		bar.firstElementChild.style.width = (100 * k) + '%';
+		bar.setAttribute('aria-valuenow', Math.round(100 * k));
+	}
+	function busy(on) {
+		bar.classList.toggle('busy', on);
+	}
+	function fail(err) {
 		console.error(err);
-		if (err instanceof Error) {
-			setStatusNotice(err.message);
-		} else if (typeof err === 'string') {
-			setStatusNotice(err);
-		} else {
-			setStatusNotice('An unknown error occurred.');
-		}
-		setStatusMode('notice');
-		initializing = false;
+		live = false;
+		clearInterval(timer);
+		walker.classList.remove('on');
+		busy(false);
+		const box = $('notice');
+		const what = err instanceof Error ? err.message : (typeof err === 'string' ? err : 'An unknown error occurred.');
+		box.textContent = '';
+		const head = document.createElement('b');
+		head.textContent = 'SHIFT CANCELLED';
+		const body = document.createElement('span');
+		body.textContent = 'The night would not open in this browser. Reload the page first; if that fails, an up-to-date Chrome, Edge, Firefox or Safari should do it.';
+		const small = document.createElement('small');
+		small.textContent = what;
+		box.append(head, body, small);
+		box.style.display = 'block';
+	}
+	function done() {
+		if (!live) return;
+		live = false;
+		clearInterval(timer);
+		busy(false);
+		at(1);
+		walker.classList.remove('on');
+		shown = 0;
+		$('memo').textContent = 'Not tonight. Clock in.';
+		$('memo').style.opacity = 1;
+		$('count').textContent = '';
+		setTimeout(() => overlay.classList.add('gone'), 500);
+		setTimeout(() => overlay.remove(), 1300);
 	}
 
-	const missing = Engine.getMissingFeatures({
-		threads: GODOT_THREADS_ENABLED,
-	});
+	at(0);
+	turn();
+	timer = setInterval(turn, 4200);
 
+	const missing = Engine.getMissingFeatures({ threads: GODOT_THREADS_ENABLED });
 	if (missing.length !== 0) {
 		if (GODOT_CONFIG['serviceWorker'] && GODOT_CONFIG['ensureCrossOriginIsolationHeaders'] && 'serviceWorker' in navigator) {
-			let serviceWorkerRegistrationPromise;
+			let registered;
 			try {
-				serviceWorkerRegistrationPromise = navigator.serviceWorker.getRegistration();
+				registered = navigator.serviceWorker.getRegistration();
 			} catch (err) {
-				serviceWorkerRegistrationPromise = Promise.reject(new Error('Service worker registration failed.'));
+				registered = Promise.reject(new Error('Service worker registration failed.'));
 			}
-			// There's a chance that installing the service worker would fix the issue
 			Promise.race([
-				serviceWorkerRegistrationPromise.then((registration) => {
-					if (registration != null) {
-						return Promise.reject(new Error('Service worker already exists.'));
-					}
-					return registration;
-				}).then(() => engine.installServiceWorker()),
-				// For some reason, `getRegistration()` can stall
-				new Promise((resolve) => {
-					setTimeout(() => resolve(), 2000);
-				}),
-			]).then(() => {
-				// Reload if there was no error.
-				window.location.reload();
-			}).catch((err) => {
-				console.error('Error while registering service worker:', err);
-			});
+				registered.then((registration) => registration != null
+					? Promise.reject(new Error('Service worker already exists.')) : registration
+				).then(() => engine.installServiceWorker()),
+				new Promise((resolve) => { setTimeout(resolve, 2000); }),
+			]).then(() => window.location.reload()).catch((err) => console.error('Error while registering service worker:', err));
 		} else {
-			// Display the message as usual
-			const missingMsg = 'Error\nThe following features required to run Godot projects on the Web are missing:\n';
-			displayFailureNotice(missingMsg + missing.join('\n'));
+			fail('Missing here:\n' + missing.join('\n'));
 		}
-	} else {
-		setStatusMode('progress');
-		engine.startGame({
-			'onProgress': function (current, total) {
-				if (current > 0 && total > 0) {
-					statusProgress.value = current;
-					statusProgress.max = total;
-				} else {
-					statusProgress.removeAttribute('value');
-					statusProgress.removeAttribute('max');
-				}
-			},
-		}).then(() => {
-			setStatusMode('hidden');
-		}, displayFailureNotice);
+		return;
 	}
+
+	engine.startGame({
+		onProgress: function (current, total) {
+			if (!live) return;
+			if (current > 0 && total > 0) {
+				const k = Math.min(current / total, 1);
+				at(0.96 * k);
+				busy(k >= 1);
+				$('count').textContent = k < 1
+					? (current / 1048576).toFixed(0) + ' of ' + (total / 1048576).toFixed(0) + ' MB'
+					: 'OPENING THE GATES';
+			} else {
+				busy(true);
+			}
+		},
+	}).then(done, fail);
 }());
 		</script>
 	</body>

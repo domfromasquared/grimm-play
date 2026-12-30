@@ -21,13 +21,13 @@ Sound on, please. Every thud, chime and footstep was made for this graveyard, an
 | `S` / `↓` / `K` in the air | Drop Reap |
 | `E` | Use the power you won at the slot machine, if you won one |
 | `L` | The night's manifest: who fell, how, and who got away |
-| `Esc` / `P` | Pause. The night won't, but you may. Five pages, turned with ← → (or LB RB): the job, field notes (what everything does, and the banner's last few lines), the office (hush the music or the effects, back to the last lamp, clock out), the fine print and the record |
+| `Esc` / `P` | Pause. The night won't, but you may. Six pages, turned with ← → (or LB RB): the job, field notes (what everything does, and the banner's last few lines), the office (hush the music or the effects, back to the last lamp), the fine print, the record and the wall. Clocking out, back to the title, is at the foot of every page |
 
 `J` `K` `I` are a one-handed cluster: run with the other hand on `A` `D` or the arrows.
 
 **With a gamepad:** d-pad or left stick to run, A to jump, X or B (or down) to slash and Drop Reap, either shoulder to Flicker, Y for the power, Start to pause, Back for the manifest. Every screen takes the pad, and the controls shown follow whichever you used last, named the way your pad prints them (✕ and □ on a PlayStation pad, B and A swapped on a Nintendo one). We're attentive like that.
 
-**The fine print** (the pause card's fourth page) is yours to set: music and effects levels, screen shake, reduced motion, bigger text, hits a life (three, five or one), night speed (down to 80%, every jump still made), lighter reviews (each hit on a boss counts for more) and hall passes (skip to the next room's lamp). Nobody upstairs reads the fine print, and none of it changes what the night thinks of you.
+**The fine print** (the pause card's fourth page) is yours to set: music and effects levels, voices, the picture (auto, full or plain), screen shake, rumble, reduced motion, bigger text, hits a life (three, five or one), night speed (down to 80%, every jump still made), lighter reviews (each hit on a boss counts for more) and hall passes (skip to the next room's lamp). Nobody upstairs reads the fine print, and none of it changes what the night thinks of you.
 
 Grimm gets three hits a life, counted in the soul flames under the night's name. The first two knock him flat and he gets back up: where he stood, or on the last solid ground if spikes or thin air were involved. The third is a proper death, and it's back to the last lamp you lit. Every room lights one at its door. The paperwork restarts there.
 
@@ -52,6 +52,12 @@ The Temp does everything you just did, a second after you did it. He has never h
 The Pit Boss runs the floor from a hole beside his own slot machine, which tells you most of what you need to know about him. He pulls the lever, the reels shed whatever they like on you, and the STOP that's lit is always the one at the far end. Drop Reap it on a line of bombs and he leans in to admire his winnings. Let him. The house does cheat, just not every spin.
 
 The Board is the top of the chain, and it doesn't come to you: the whole night tips onto its table, seen from above, and its planchette slides at you like it's late for something. Hop, and Drop Reap the glass. Break it and the thing goes limp for a few seconds, just long enough to lean on it, or get a grip (`Shift`) and haul it, over the letter that's lit and put some words in its mouth for a change. A little green flame falls out of the glass, too. That's a hit you're owed. Step on it. Then it mends, and takes notes. Some of the notes are on fire. Finish its sentence for it and the meeting is over. After that there's a long road, a casino a long way off, and a decision you made some time ago.
+
+Nights come with weather now: harvest moons, rain, fog, snow, storms, a dawn that never quite arrives and an eclipse. Management sends a memo about each. None of it changes a jump. It's just weather. It isn't personal.
+
+People talk down here. The bosses have opinions, Grimm has more of them, and everyone mumbles in a voice of his own. If you'd rather they didn't, the fine print can hush them.
+
+There are 22 commendations to earn, for things like finishing a night unscratched, finding four aces, and dying a hundred times. They hang on the wall, the pause card's last page. Frames are deducted from pay.
 
 Can't wait for your review? Performance reviews, on the title, sits you down with any of the seven whenever you like, as practice. None of it goes in your file: chips won or lost go back in the drawer, the deaths never happened, and tonight is exactly where you left it. Your best time for each is kept, though, beside his name. Leave through the arch, or from the pause sheet when the meeting is going badly.
 
