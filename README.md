@@ -63,7 +63,7 @@ Can't wait for your review? Performance reviews, on the title, sits you down wit
 
 Once the lessons are behind you, the title offers the daily shift: one night a day, the same rooms for everyone on that date, off the books, against the clock. Your best for the day is kept. Tomorrow's is someone else's problem.
 
-Past night 35 the reviews come round again, a little quicker each time round (never so quick that a warning comes under six-tenths of a second). It's the calendar, not you. From night 12 the nights run a room longer, and the extra room is never an easy one.
+Past night 35 the reviews come round again, a little quicker each time round (never so quick that a warning comes under six-tenths of a second). It's the calendar, not you. From night 12 the nights run a room longer, and the extra room is never an easy one. Between nights 13 and 28 the late shift opens six more of those, one at a time. HR calls it growth.
 
 Set hits a life to one and it's a graveyard shift: start a night that way and the arch pays its chips twice. Every night's card keeps the shift: chips, deaths, knocks and the time on the clock, and a stamp for a night without a scratch.
 
@@ -73,6 +73,6 @@ A night going badly can be unfiled: *clock out* on the pause card (press it twic
 
 The house's machine is honest, which is more than most: a pair is half your stake back and it says so, and nothing is nudged a notch off the line to tease you. Beside it hangs the marker: 200 chips, name your power, no reels involved. The house hates that.
 
-Your nights are remembered in this browser's storage. Fondly. Too fondly. The record (the pause card's last page) shows what's on file: nights, souls, deaths, Aces, caves, reviews passed, best times. It is shown, never read back.
+Your nights are remembered in this browser's storage. Fondly. Too fondly. The record (the pause card's fifth page) shows what's on file: nights, souls, deaths, Aces, caves, reviews passed, best times. It is shown, never read back.
 
 This repository holds only the built game (Godot 4.7.2 web export). The fonts it bundles are free fonts; their licences are in `licenses/`.
